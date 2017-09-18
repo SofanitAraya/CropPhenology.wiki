@@ -17,7 +17,7 @@ CropPhenology has two functions: PhenoMetrics and MultiPointsPlots.
 
 **PhenoMetrics:-** takes the path for the time series vegetation index data and the vector file that defines the Area of Interest (AOI). It extracts fifteen phenological metrics (Figure 2) which represent the seasonal growth condition of the crop at each pixel for the season. The output is presented as a raster stack of phenological metrics or a table of phenological metrics for point AOI.  Table 1 summaises the defined metrics and their descriptions.
 
-![](https://github.com/SofanitAraya/CropPhenology/blob/master/man/figures/Figure.jpg)
+
 
 
 ![](https://github.com/SofanitAraya/CropPhenology/blob/master/man/figures/Figure.jpg)
