@@ -19,10 +19,9 @@ CropPhenology has two functions: PhenoMetrics and MultiPointsPlots.
 
 ![](https://github.com/SofanitAraya/CropPhenology/blob/master/man/figures/Figure2.jpg)
 
-
+![](https://github.com/SofanitAraya/CropPhenology/blob/master/man/figures/Figure3.jpg)
 
 **MultiPointsPlots:-**  provides the user with the ability to visualise the NDVI curve by plotting the temporal sequences of NDVI values of user selected raster pixels (maximum of five). This allows the user to observe the spatial and temporal differences in relative dynamics of the vegetation index for the selected points. Figure 3 shows example for the output of MultiPointsPlots.
 
 
 
-  \figure{Figure4}
