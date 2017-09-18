@@ -1,5 +1,6 @@
-                                         # # ************Welcome to the CropPhenology wiki!
-                             Sofanit Araya, Bertram Ostendorf, Megan Lewis and Greg Lyle
+                                      
+# Welcome to the CropPhenology wiki!
+_Sofanit Araya, Bertram Ostendorf, Megan Lewis and Greg Lyle_
 ***
 
 # Introduction
@@ -16,9 +17,10 @@ CropPhenology has two functions: PhenoMetrics and MultiPointsPlots.
 
 **PhenoMetrics:-** takes the path for the time series vegetation index data and the vector file that defines the Area of Interest (AOI). It extracts fifteen phenological metrics (Figure 2) which represent the seasonal growth condition of the crop at each pixel for the season. The output is presented as a raster stack of phenological metrics or a table of phenological metrics for point AOI.  Table 1 summaises the defined metrics and their descriptions.
 
-\figure{Figure2}
+![](https://github.com/SofanitAraya/CropPhenology/blob/master/man/figures/Figure.jpg)
 
-\figure{Figure3}
+
+![](https://github.com/SofanitAraya/CropPhenology/blob/master/man/figures/Figure.jpg)
 
 **MultiPointsPlots:-**  provides the user with the ability to visualise the NDVI curve by plotting the temporal sequences of NDVI values of user selected raster pixels (maximum of five). This allows the user to observe the spatial and temporal differences in relative dynamics of the vegetation index for the selected points. Figure 3 shows example for the output of MultiPointsPlots.
 
