@@ -1,11 +1,10 @@
 Welcome to the CropPhenology wiki!
-Introduction
+# Introduction
 
 
 Multi temporal vegetation index data can be used to get information on seasonal vegetation growth dynamics. This information indicates vegetation phenological growth stages and conditions of environmental factors influencing the vegetation growth. In cropping regions the crop growth dynamics observed from multi temporal vegetation index data has been used in applications such as crop type detection (Zhong et.al. 2011, Roerink et.al. 2011), regional crop yield estimation (Hill et.al. 2003) and many more related studies. Moreover, the long term vegetation dynamics can provide information about influential environmental factors such as soil property mapping (Araya et,al. 2016).
 Plotting a time series of vegetation index values across time creates a curve that summarises the vegetation dynamics (Figure 1). Extraction of seasonal parameters is an essential step for analysing such vegetation dynamics curve. CropPhenology package has been developed to extract phenological parameters from time series vegetation index data in cropping regions.
 
-\figure{Figure1}
 
 Overview of data processing
 
