@@ -1,5 +1,5 @@
-Welcome to the CropPhenology wiki!
-
+                                     # Welcome to the CropPhenology wiki!
+                             _Sofanit Araya, Bertram Ostendorf, Megan Lewis and Greg Lyle_
 ***
 
 # Introduction
