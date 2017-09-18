@@ -1,4 +1,4 @@
-                                     # ****Welcome to the CropPhenology wiki!
+                                         # # ************Welcome to the CropPhenology wiki!
                              Sofanit Araya, Bertram Ostendorf, Megan Lewis and Greg Lyle
 ***
 
