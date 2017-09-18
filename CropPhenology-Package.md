@@ -29,4 +29,16 @@ CropPhenology has two functions: PhenoMetrics and MultiPointsPlots.
 
 ***
 
-Refrences
+References
+
+Araya, S., Lyle, G., Lewis, M., and Ostendorf, B. 2016. Phenologic metrics derived from MODIS NDVI as indicators for Plant Available Water-holding Capacity. Ecological Indicators 60:1263- 1272. http://dx.doi.org/10.1016/j.ecolind.2015.09.012
+
+Hill, M. J. and Donald, G. E. 2003. Estimating spatio-temporal patterns of agricultural productivity in fragmented landscapes using AVHRR NDVI time series. Remote Sensing of Environment 84:367- 384. http://dx.doi.org/10.1016/s0034-4257(02)00128-1
+
+Roerink, G. J., Danes, M. H. G. I., Prieto, O. G., De Wit, A. J. W., and Van Vliet, A. J. H. 2011. Deriving plant phenology from remote sensing. in 6th International Workshop on the Analysis of Multi-temporal Remote Sensing Images, Trento, Italy, P 261-264
+
+Zhong, L., Hawkins, T., Biging, G., Gong, P., 2011. A phenology-based approach to map crop types in the San Joaquin Valley, California. International Journal of Remote Sensing, 32, 7777-7804.
+
+
+***
+
